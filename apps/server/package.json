@@ -31,7 +31,7 @@
     "@t3-oss/env-core": "0.13.10",
     "@unkey/api": "2.2.0",
     "@upstash/qstash": "2.6.2",
-    "hono": "4.13.16",
+    "hono": "4.13.26",
     "nanoid": "5.1.16",
     "percentile": "1.6.0",
     "validator": "13.15.35",
